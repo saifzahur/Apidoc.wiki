@@ -6,10 +6,19 @@ POST
 
 ## Header Content
 <table>
-<tr><td>a</td></tr>
+<tr>
+   <td>Key</td>
+   <td>value</td>
+</tr>
+<tr>
+   <td>Accept</td>
+   <td>application/json</td>
+</tr>
+<tr>
+   <td>Content-Type</td>
+   <td>application/x-www-form-urlencoded</td>
+</tr>
 </table>
-Accept:application/json
-Content-Type: application/x-www-form-urlencoded
 
 ## Body Content
 Encoding type: x-www-form-urlencoded
