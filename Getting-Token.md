@@ -23,3 +23,23 @@ POST
 ## Body Content
 Encoding type: x-www-form-urlencoded
 
+<table>
+<tr>
+   <td>Key</td>
+   <td>Description</td>
+</tr>
+<tr>
+   <td>client_id</td>
+   <td>client id provided by us</td>
+</tr>
+<tr>
+   <td>client_secret</td>
+   <td>aclient secret provided by us </td>
+</tr>
+<tr>
+   <td>grant_type</td>
+   <td>value should be _client_credentials_</td>
+</tr>
+
+
+</table>
